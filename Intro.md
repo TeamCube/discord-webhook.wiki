@@ -8,7 +8,6 @@ While everyone absolutely loves pneumatic tubes (100% true), it's important to n
 
 Some services and websites are built to easily incorporate webhooks and send messages outwards, but some aren't. Here's a little handy reference list:
 
- **Can use webhooks**:	**Can't really use webhooks**:
-  GitHub	        Twitch / YouTube
-  CircleCI	        Nelly The Hamster
-  DataDog	        Facebook
+**Can use webhooks**: GitHub, CircleCI, DataDog
+
+**Can't really use webhooks:**: Twitch / YouTube, Nelly The Hamster,  Facebook
